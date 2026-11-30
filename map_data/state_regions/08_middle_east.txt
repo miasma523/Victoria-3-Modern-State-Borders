@@ -19,6 +19,8 @@
         undiscovered_amount = 60
     }
     naval_exit_id = 3046
+    min_cold_effect = 0.00
+    max_cold_effect = 0.02
 }
 
 STATE_OMAN = {
@@ -40,6 +42,8 @@ STATE_OMAN = {
         undiscovered_amount = 30
     }
     naval_exit_id = 3073
+    min_cold_effect = 0.00
+    max_cold_effect = 0.01
 }
 
 STATE_ABU_DHABI = {
@@ -47,7 +51,7 @@ STATE_ABU_DHABI = {
     id = 400
     subsistence_building = "building_subsistence_pasture"
     provinces = { "x0DC972" "x1830A7" "x28D126" "x4D3B30" "x631F32" "x65A581" "x69B568" "x70D020" "x723F1D" "x8C6854" "xA9240B" "xC9472E" "xD12977" "xE8E0A4" "xF0D021" "xFF7473" }
-    # prime_land = { x5w05AE0 x2768F8 xEF5020 }
+    prime_land = { x505AE0 x2768F8 xEF5020 }
     city = "x8C6854"
     port = "x65A581"
     farm = "xF0D021"
@@ -63,6 +67,8 @@ STATE_ABU_DHABI = {
         undiscovered_amount = 80
     }
     naval_exit_id = 3046
+    min_cold_effect = 0.00
+    max_cold_effect = 0.04
 }
 
 STATE_YEMEN = {
@@ -93,7 +99,7 @@ STATE_YEMEN = {
 STATE_HEDJAZ = {
     id = 402
     subsistence_building = "building_subsistence_pasture"
-    provinces = { "x01B53C" "x034F87" "x04F7B6" "x0521C1" "x05AA56" "x12C743" "x189DA8" "x1B7D77" "x1BC05F" "x1DBFE3" "x1EBD1A" "x21BF48" "x21EDF5" "x226FAA" "x24FBED" "x27A2A8" "x28DBD5" "x292DD7" "x2999ED" "x2B5B11" "x3090A0" "x314E1E" "x320615" "x3B598C" "x3BE5E7" "x46CB97" "x490DFA" "x4F8C15" "x521E15" "x56AD8A" "x5A8CB9" "x5CBEA7" "x5DA23F" "x5DF095" "x5F15CE" "x60A82A" "x60CD79" "x61CFA0" "x6809FA" "x694321" "x6AB15B" "x6DE5B5" "x6DECD7" "x6E30A8" "x73D602" "x74B86E" "x74CB6D" "x75C3D2" "x778137" "x7CE787" "x7E1168" "x7FB9EE" "x80B1A9" "x862801" "x87AE0B" "x8BF770" "x8DCF10" "x91C7AF" "x926BB8" "x93BDD6" "x96DD61" "x9BC8FF" "x9D05B5" "x9DCEC5" "xA1824A" "xA3FA9D" "xA657F7" "xA81C83" "xA8EF8C" "xADCFD1" "xADF397" "xAF3276" "xB090A0" "xB2A43B" "xB47D47" "xBB2219" "xBB3419" "xBB9BB6" "xBBA7D8" "xC6CF64" "xCD06B6" "xCE4CD0" "xCEC06C" "xD128E6" "xD24798" "xDAF133" "xDD0665" "xDF5580" "xE0B808" "xE19850" "xE2A4DE" "xE4415E" "xE463A6" "xE49A74" "xE4A66C" "xE5D28A" "xE6B022" "xE78A14" "xECA39C" "xEEB4B7" "xF4D889" "xF5C539" "xF9520D" }
+    provinces = { "x01B53C" "x034F87" "x04F7B6" "x0521C1" "x05AA56" "x12C743" "x189DA8" "x1B7D77" "x1BC05F" "x1DBFE3" "x1EBD1A" "x21BF48" "x21EDF5" "x226FAA" "x24FBED" "x27A2A8" "x28DBD5" "x292DD7" "x2999ED" "x2B5B11" "x3090A0" "x314E1E" "x320615" "x3B598C" "x3BE5E7" "x46CB97" "x490DFA" "x4F8C15" "x50A387" "x521E15" "x56AD8A" "x5A8CB9" "x5CBEA7" "x5DA23F" "x5DF095" "x5F15CE" "x60A82A" "x60CD79" "x61CFA0" "x6809FA" "x694321" "x6AB15B" "x6DE5B5" "x6DECD7" "x6E30A8" "x73D602" "x74B86E" "x74CB6D" "x75C3D2" "x778137" "x7CE787" "x7E1168" "x7FB9EE" "x80B1A9" "x862801" "x87AE0B" "x8BF770" "x8DCF10" "x8DED0C" "x91C7AF" "x926BB8" "x93BDD6" "x96DD61" "x9BC8FF" "x9D05B5" "x9DCEC5" "xA1824A" "xA3FA9D" "xA657F7" "xA81C83" "xA8EF8C" "xADCFD1" "xADF397" "xAF3276" "xB090A0" "xB2A43B" "xB47D47" "xBB2219" "xBB3419" "xBB9BB6" "xBBA7D8" "xC6CF64" "xCD06B6" "xCE4CD0" "xCEC06C" "xD128E6" "xD24798" "xDAF133" "xDD0665" "xDF5580" "xE0B808" "xE19850" "xE2A4DE" "xE4415E" "xE463A6" "xE49A74" "xE4A66C" "xE5D28A" "xE6B022" "xE78A14" "xECA39C" "xEEB4B7" "xF4D889" "xF5C539" "xF9520D" }
     traits = { "state_trait_tihamah" }
     city = "xE19850"
     port = "x862801"
@@ -107,12 +113,14 @@ STATE_HEDJAZ = {
         building_fishing_wharf = 5
     }
     naval_exit_id = 3047
+    min_cold_effect = 0.00
+    max_cold_effect = 0.03
 }
 
 STATE_HAIL = {
     id = 403
     subsistence_building = "building_subsistence_pasture"
-    provinces = { "x00B021" "x011A2F" "x059E9F" "x081DD4" "x0E3333" "x0E606A" "x11A9A4" "x130CEC" "x1332B9" "x16AA3B" "x1AFF99" "x1BC279" "x1CF62E" "x1D96F8" "x217576" "x27DDAC" "x28C1E8" "x28DBAD" "x2937E4" "x2BAA0A" "x2BCAA5" "x3068DF" "x307F57" "x30EBD1" "x328E22" "x388A84" "x389704" "x3B179D" "x3E4014" "x3F8A4B" "x3FEADD" "x401521" "x405F10" "x44074C" "x458484" "x460D09" "x46E03C" "x488838" "x48DC3C" "x48E404" "x4B8848" "x4C5D5F" "x50A5AD" "x53215C" "x54B461" "x570586" "x57E5FC" "x5A6200" "x5A986D" "x5AAB63" "x5BA9F3" "x5F4303" "x609720" "x68A578" "x6910E2" "x69D7E7" "x705120" "x71291D" "x7163A1" "x754541" "x760116" "x7B6B4D" "x7DA074" "x803121" "x8229D9" "x8241B7" "x8256C9" "x83A8BC" "x84592D" "x8582F8" "x881873" "x8D66EA" "x90776F" "x90E0EA" "x91BB79" "x920B4A" "x92CA55" "x93179D" "x946FD4" "x949F2A" "x9BD6E3" "x9FE32C" "xA0251B" "xA04148" "xA1AD00" "xA2B74B" "xA37483" "xA5E10E" "xA60DFE" "xA7B102" "xA81C4A" "xA9C5FE" "xAAC851" "xAC7DDC" "xACDA6F" "xB011A0" "xB3B3AE" "xB3FC59" "xB46AF9" "xB4CC55" "xB5E66A" "xB66B21" "xBA976C" "xC1AFC6" "xCA15F6" "xCB2408" "xCB37B1" "xCC9EF0" "xCCA55B" "xD088C8" "xD0C6ED" "xD9A997" "xDA2107" "xDCA1DD" "xDD224F" "xDD5764" "xDF5AD9" "xDF5AFC" "xE15684" "xE2AE6A" "xE341F7" "xE65A5E" "xE9E209" "xEBBF58" "xEF8A47" "xEFB342" "xF14451" "xF163D2" "xF6C5D3" "xF8FF73" "xF94BA1" }
+    provinces = { "x0030A0" "x00B021" "x011A2F" "x01E950" "x059E9F" "x081DD4" "x0972E0" "x0E3333" "x0E606A" "x11A9A4" "x130CEC" "x1332B9" "x16AA3B" "x1AFF99" "x1BC279" "x1C3F80" "x1CF62E" "x1D96F8" "x1FF559" "x203F3E" "x2164B9" "x217576" "x27DDAC" "x28C1E8" "x28DBAD" "x2937E4" "x2BAA0A" "x2BC2EE" "x2BCAA5" "x2EA1C0" "x2F8925" "x3068DF" "x307F57" "x30EBD1" "x30EFBE" "x328E22" "x332989" "x336DA5" "x3698B6" "x388A84" "x389704" "x3B179D" "x3E4014" "x3F8A4B" "x3FEADD" "x401521" "x405F10" "x42D850" "x44074C" "x458484" "x460D09" "x461557" "x46784B" "x46E03C" "x488838" "x48DC3C" "x48E404" "x4B8848" "x4C5D5F" "x4CF20D" "x50A5AD" "x531544" "x53215C" "x54B461" "x570586" "x57E5FC" "x5A6200" "x5A986D" "x5AAB63" "x5ABE79" "x5BA9F3" "x5CB1D1" "x5CC6DD" "x5F4303" "x5FBEAB" "x6090E0" "x609720" "x68A578" "x68BA3E" "x6910E2" "x69D7E7" "x6C593D" "x6C8E49" "x705120" "x71291D" "x7163A1" "x73246F" "x733357" "x738496" "x754541" "x760116" "x76F2F5" "x77A913" "x7B6B4D" "x7DA074" "x803121" "x8229D9" "x8241B7" "x8256C9" "x82B24D" "x83A8BC" "x84592D" "x8582F8" "x87F943" "x881873" "x8D66EA" "x90776F" "x908AEA" "x90E0EA" "x91BB79" "x920B4A" "x92CA55" "x93179D" "x946FD4" "x949F2A" "x94ADBF" "x9BD6E3" "x9CED6B" "x9F049F" "x9FE32C" "xA0251B" "xA04148" "xA0D060" "xA18F1A" "xA1AD00" "xA2B74B" "xA37483" "xA4E920" "xA5E10E" "xA60DFE" "xA7B102" "xA81C4A" "xA9C5FE" "xAAC851" "xAC7DDC" "xACDA6F" "xB011A0" "xB3B3AE" "xB3FC59" "xB46AF9" "xB4CC55" "xB5E66A" "xB66B21" "xB77CA8" "xB78BC7" "xB9C9EB" "xBA976C" "xC1AFC6" "xCA15F6" "xCB2408" "xCB37B1" "xCC9EF0" "xCCA55B" "xD088C8" "xD0C6ED" "xD9A997" "xDA2107" "xDCA1DD" "xDD224F" "xDD5764" "xDF5AD9" "xDF5AFC" "xE0D0E0" "xE15684" "xE2AE6A" "xE341F7" "xE65A5E" "xE8DCB1" "xE92697" "xE9E209" "xEBBF58" "xEF6A66" "xEF8A47" "xEFB342" "xF14451" "xF163D2" "xF6C5D3" "xF85497" "xF8FF73" "xF94BA1" }
     prime_land = { x4C5D5F x705120 x920B4A xCB2408 xEF8A47 x16AA3B x1BC279 x2BAA0A x4B8848 x90E0EA x3E4014 x7DA074 x2BCAA5 xDD5764 x28C1E8 x83A8BC xCCA55B }
     traits = { "state_trait_arabian_desert" }
     city = "x389704"
@@ -126,6 +134,12 @@ STATE_HAIL = {
         building_fishing_wharf = 2
     }
     naval_exit_id = 3046
+    blockade_locator = {
+        position = { 5242 0 2114 }
+        yaw = -172
+    }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.07
 }
 
 STATE_CYPRUS = {
@@ -142,16 +156,18 @@ STATE_CYPRUS = {
     capped_resources = {
         building_logging_camp = 2
         building_fishing_wharf = 5
-        building_iron_mine = 5
+        building_copper_mine = 9
         building_sulfur_mine = 5
     }
     naval_exit_id = 3034
+    min_cold_effect = 0.00
+    max_cold_effect = 0.17
 }
 
 STATE_TRANSJORDAN = {
     id = 405
     subsistence_building = "building_subsistence_orchard"
-    provinces = { "x0C8C1E" "x104A1B" "x32C1E8" "x599378" "x5BDBD7" "x60D0E0" "x720E3F" "xA25988" "xC2B483" "xE050E0" "xF85497" "x46784B" "xE0D0E0" "x2BC2EE" "x332989" "x5FBEAB" "xE92697" "xEF6A66" "x9F049F" "x50A387" "x8DED0C" }
+    provinces = { "x0C8C1E" "x104A1B" "x32C1E8" "x599378" "x5BDBD7" "x60D0E0" "x720E3F" "xA25988" "xC2B483" "xE050E0" }
     city = "xC2B483"
     port = "xE050E0"
     farm = "x720E3F"
@@ -165,6 +181,8 @@ STATE_TRANSJORDAN = {
         building_sulfur_mine = 12
     }
     naval_exit_id = 3047
+    min_cold_effect = 0.00
+    max_cold_effect = 0.10
 }
 
 STATE_PALESTINE = {
@@ -185,6 +203,8 @@ STATE_PALESTINE = {
         building_sulfur_mine = 9
     }
     naval_exit_id = 3034
+    min_cold_effect = 0.00
+    max_cold_effect = 0.11
 }
 
 STATE_LEBANON = {
@@ -205,12 +225,14 @@ STATE_LEBANON = {
         building_fishing_wharf = 5
     }
     naval_exit_id = 3034
+    min_cold_effect = 0.00
+    max_cold_effect = 0.15
 }
 
 STATE_SYRIA = {
     id = 408
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x0F0BCB" "x186A43" "x2FDA89" "x3E0347" "x499A08" "x6905BC" "x7A1679" "x80B020" "x8EF895" "x99646E" "x9A258F" "x9AAC16" "xCB0113" "xD1C9DA" "xE009D7" "xE011E0" "xE09060" "xE2C7D1" "x461557" "xA4E920" "x73246F" "x5CB1D1" "x0030A0" "x5CC6DD" "x336DA5" }
+    provinces = { "x0F0BCB" "x186A43" "x2FDA89" "x3E0347" "x499A08" "x6905BC" "x7A1679" "x80B020" "x8EF895" "x99646E" "x9A258F" "x9AAC16" "xCB0113" "xD1C9DA" "xE009D7" "xE011E0" "xE09060" "xE2C7D1" }
     traits = { "state_trait_euphrates_river" }
     city = "x186A43"
     farm = "x9A258F"
@@ -221,6 +243,8 @@ STATE_SYRIA = {
     capped_resources = {
         building_logging_camp = 2
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.15
 }
 
 STATE_ALEPPO = {
@@ -240,12 +264,14 @@ STATE_ALEPPO = {
         building_fishing_wharf = 5
     }
     naval_exit_id = 3034
+    min_cold_effect = 0.00
+    max_cold_effect = 0.19
 }
 
 STATE_BAGHDAD = {
     id = 410
     subsistence_building = "building_subsistence_orchard"
-    provinces = { "x0748CD" "x0B769F" "x0CA064" "x13CEE0" "x1D7CB1" "x1EC145" "x1EDF69" "x205060" "x20D060" "x281DD3" "x312AA2" "x34A371" "x396DB2" "x4F90CC" "x4FD1AE" "x50D95C" "x523252" "x54DF0B" "x5F9550" "x679B60" "x79A258" "x7AD6CB" "x7F8783" "x803872" "x81730A" "x92702E" "xA05060" "xA4A407" "xAE7D6F" "xBB57AC" "xC375C0" "xDC55AB" "xE090E0" "xEE1814" "x6090E0" "xB9C9EB" "x4CF20D" "x908AEA" "x6C8E49" "x733357" "xB78BC7" "x94ADBF" "x82B24D" "x9CED6B" "xB77CA8" "x3698B6" "xA18F1A" "x5ABE79" "x2F8925" "x68BA3E" "x01E950" "x738496" "x42D850" "x30EFBE" }
+    provinces = { "x0748CD" "x0B769F" "x0CA064" "x13CEE0" "x1D7CB1" "x1EC145" "x1EDF69" "x205060" "x20D060" "x281DD3" "x312AA2" "x34A371" "x396DB2" "x4F90CC" "x4FD1AE" "x50D95C" "x523252" "x54DF0B" "x5F9550" "x679B60" "x79A258" "x7AD6CB" "x7F8783" "x803872" "x81730A" "x92702E" "xA05060" "xA4A407" "xAE7D6F" "xBB57AC" "xC375C0" "xDC55AB" "xE090E0" "xEE1814" }
     traits = { "state_trait_mesopotamian_floodplain" "state_trait_tigris_river" "state_trait_euphrates_river" }
     city = "x205060"
     farm = "x205060"
@@ -257,12 +283,14 @@ STATE_BAGHDAD = {
         type = "building_oil_rig"
         undiscovered_amount = 40
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.14
 }
 
 STATE_MOSUL = {
     id = 411
     subsistence_building = "building_subsistence_orchard"
-    provinces = { "x00B0A0" "x029A2B" "x07BB1D" "x0A79A0" "x111137" "x130A78" "x1F3350" "x2090E0" "x2F0CE8" "x389F34" "x4BE9F1" "x6F55BA" "xA2BD38" "xB09D9C" "xBAF0C7" "xC11149" "xD097E1" "xE4E63B" "x0D20D8" "x246A9F" "xE67DB6" "x1F78F4" "xF98995" "xBD22F1" }
+    provinces = { "x00B0A0" "x029A2B" "x07BB1D" "x0A79A0" "x111137" "x130A78" "x1F3350" "x2090E0" "x2F0CE8" "x389F34" "x4BE9F1" "x6F55BA" "xA2BD38" "xB09D9C" "xBAF0C7" "xC11149" "xD097E1" "xE4E63B" }
     traits = { "state_trait_tigris_river" }
     city = "x6F55BA"
     farm = "x07BB1D"
@@ -277,12 +305,14 @@ STATE_MOSUL = {
         type = "building_oil_rig"
         undiscovered_amount = 40
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.19
 }
 
 STATE_DEIR_EZ_ZOR = {
     id = 412
     subsistence_building = "building_subsistence_pasture"
-    provinces = { "x19152C" "x1B437C" "x1ECFDA" "x205956" "x24B968" "x479916" "x519F26" "x56095E" "x6BDF5C" "x849047" "x969057" "x97B814" "x9A097B" "xA6B14C" "xBF549D" "xC414B6" "xCE5C9A" "xF5D646" }
+    provinces = { "x0D20D8" "x19152C" "x1B437C" "x1ECFDA" "x1F78F4" "x205956" "x246A9F" "x24B968" "x479916" "x519F26" "x56095E" "x6BDF5C" "x849047" "x969057" "x97B814" "x9A097B" "xA6B14C" "xBD22F1" "xBF549D" "xC414B6" "xCE5C9A" "xE67DB6" "xF5D646" "xF98995" }
     traits = { "state_trait_euphrates_river" }
     city = "x849047"
     farm = "x97B814"
@@ -290,14 +320,16 @@ STATE_DEIR_EZ_ZOR = {
     wood = "x1ECFDA"
     arable_land = 20
     arable_resources = { "building_millet_farm" "building_livestock_ranch" "building_tobacco_plantation" }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.18
 }
 
 STATE_BASRA = {
     id = 413
     subsistence_building = "building_subsistence_orchard"
-    provinces = { "x1CC9CC" "x1D7F5E" "x2050E0" "x41F864" "x6CBE21" "x7CAD29" "x807060" "x88ADC8" "x93CB74" "x9F9CCA" "xBE6A23" "xDB6370" "xF1BF17" "xFE18C1" "x0972E0" "x6C593D" "x87F943" "x531544" "x1C3F80" "x77A913" "xA0D060" "x2164B9" "x203F3E" "xE8DCB1" "x2EA1C0" "x76F2F5" "x1FF559" }
+    provinces = { "x1CC9CC" "x1D7F5E" "x2050E0" "x41F864" "x6CBE21" "x7CAD29" "x807060" "x88ADC8" "x93CB74" "x9F9CCA" "xBE6A23" "xDB6370" "xF1BF17" "xFE18C1" }
     traits = { "state_trait_mesopotamian_floodplain" "state_trait_tigris_river" "state_trait_euphrates_river" }
-    city = "xDB6370"
+    city = "x807060"
     port = "x807060"
     farm = "x9F9CCA"
     mine = "x88ADC8"
@@ -313,6 +345,8 @@ STATE_BASRA = {
         undiscovered_amount = 60
     }
     naval_exit_id = 3046
+    min_cold_effect = 0.00
+    max_cold_effect = 0.10
 }
 
 STATE_FARS = {
@@ -338,6 +372,8 @@ STATE_FARS = {
         undiscovered_amount = 60
     }
     naval_exit_id = 3046
+    min_cold_effect = 0.00
+    max_cold_effect = 0.08
 }
 
 STATE_LARISTAN = {
@@ -346,7 +382,7 @@ STATE_LARISTAN = {
     provinces = { "x0170A0" "x1BC9CB" "x2F832B" "x350DED" "x36F270" "x3FA81D" "x407020" "x42FC41" "x517637" "x75B0BE" "x8070A0" "x876E91" "x922EDA" "x9DF415" "xA54E11" "xAAA21C" "xB67223" "xB80596" "xF14D58" }
     traits = { "state_trait_natural_harbors" }
     city = "xA54E11"
-    port = "x350DED"
+    port = "x8070A0"
     farm = "x36F270"
     mine = "x407020"
     wood = "x8070A0"
@@ -362,6 +398,8 @@ STATE_LARISTAN = {
         undiscovered_amount = 40
     }
     naval_exit_id = 3046
+    min_cold_effect = 0.00
+    max_cold_effect = 0.06
 }
 
 STATE_KERMAN = {
@@ -381,6 +419,8 @@ STATE_KERMAN = {
         building_sulfur_mine = 22
         building_logging_camp = 2
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.08
 }
 
 STATE_SISTAN = {
@@ -401,6 +441,8 @@ STATE_SISTAN = {
         building_logging_camp = 3
     }
     naval_exit_id = 3048
+    min_cold_effect = 0.00
+    max_cold_effect = 0.06
 }
 
 STATE_KHORASAN = {
@@ -422,6 +464,8 @@ STATE_KHORASAN = {
         type = "building_oil_rig"
         undiscovered_amount = 20
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.16
 }
 
 STATE_KHUZESTAN = {
@@ -445,6 +489,8 @@ STATE_KHUZESTAN = {
         undiscovered_amount = 60
     }
     naval_exit_id = 3046
+    min_cold_effect = 0.00
+    max_cold_effect = 0.10
 }
 
 STATE_ISFAHAN = {
@@ -462,8 +508,11 @@ STATE_ISFAHAN = {
         building_coal_mine = 22
         building_iron_mine = 51
         building_lead_mine = 28
+        building_copper_mine = 6
         building_logging_camp = 4
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.12
 }
 
 STATE_MAZANDARAN = {
@@ -486,6 +535,8 @@ STATE_MAZANDARAN = {
         type = "building_oil_rig"
         undiscovered_amount = 20
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.20
 }
 
 STATE_IRAKAJEMI = {
@@ -504,6 +555,8 @@ STATE_IRAKAJEMI = {
         building_iron_mine = 7
         building_lead_mine = 10
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.17
 }
 
 STATE_SEMNAN = {
@@ -521,6 +574,8 @@ STATE_SEMNAN = {
         building_lead_mine = 8
         building_logging_camp = 4
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.16
 }
 
 STATE_TABRIZ = {
@@ -537,8 +592,11 @@ STATE_TABRIZ = {
         building_coal_mine = 20
         building_iron_mine = 20
         building_lead_mine = 25
+        building_copper_mine = 9
         building_logging_camp = 5
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.22
 }
 
 STATE_URMIA = {
@@ -556,6 +614,8 @@ STATE_URMIA = {
         building_iron_mine = 10
         building_logging_camp = 2
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.22
 }
 
 STATE_LURISTAN = {
@@ -577,6 +637,8 @@ STATE_LURISTAN = {
         building_logging_camp = 3
         building_iron_mine = 3
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.13
 }
 
 STATE_PERSIAN_KURDISTAN = {
@@ -598,6 +660,8 @@ STATE_PERSIAN_KURDISTAN = {
         building_logging_camp = 4
         building_iron_mine = 3
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.17
 }
 
 STATE_HUDAVENDIGAR = {
@@ -616,6 +680,8 @@ STATE_HUDAVENDIGAR = {
         building_fishing_wharf = 8
     }
     naval_exit_id = 3035
+    min_cold_effect = 0.00
+    max_cold_effect = 0.28
 }
 
 STATE_AYDIN = {
@@ -636,6 +702,12 @@ STATE_AYDIN = {
         building_fishing_wharf = 15
     }
     naval_exit_id = 3035
+    blockade_locator = {
+        position = { 4702 0 2479 }
+        yaw = 65
+    }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.23
 }
 
 STATE_KONYA = {
@@ -655,6 +727,8 @@ STATE_KONYA = {
         building_fishing_wharf = 6
     }
     naval_exit_id = 3034
+    min_cold_effect = 0.00
+    max_cold_effect = 0.22
 }
 
 STATE_KASTAMONU = {
@@ -671,10 +745,13 @@ STATE_KASTAMONU = {
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_opium_plantation" "building_vineyard" }
     capped_resources = {
         building_coal_mine = 72
+        building_copper_mine = 6
         building_logging_camp = 11
         building_fishing_wharf = 10
     }
     naval_exit_id = 3036
+    min_cold_effect = 0.00
+    max_cold_effect = 0.30
 }
 
 STATE_DIYARBAKIR = {
@@ -689,8 +766,11 @@ STATE_DIYARBAKIR = {
     arable_land = 40
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_vineyard" }
     capped_resources = {
+        building_copper_mine = 6
         building_coal_mine = 32
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.22
 }
 
 STATE_ADANA = {
@@ -711,6 +791,8 @@ STATE_ADANA = {
         building_fishing_wharf = 12
     }
     naval_exit_id = 3034
+    min_cold_effect = 0.00
+    max_cold_effect = 0.21
 }
 
 STATE_TRABZON = {
@@ -731,6 +813,8 @@ STATE_TRABZON = {
         building_fishing_wharf = 9
     }
     naval_exit_id = 3094
+    min_cold_effect = 0.00
+    max_cold_effect = 0.29
 }
 
 STATE_ERZURUM = {
@@ -749,6 +833,8 @@ STATE_ERZURUM = {
         building_lead_mine = 36
         building_logging_camp = 9
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.26
 }
 
 STATE_ANKARA = {
@@ -764,7 +850,10 @@ STATE_ANKARA = {
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_vineyard" "building_opium_plantation" }
     capped_resources = {
         building_logging_camp = 9
+        building_copper_mine = 6
     }
+    min_cold_effect = 0.00
+    max_cold_effect = 0.26
 }
 
 STATE_KARS = {
@@ -779,13 +868,37 @@ STATE_KARS = {
     arable_land = 10
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tea_plantation" "building_tobacco_plantation" }
     capped_resources = {
+        building_copper_mine = 6
         building_logging_camp = 9
         building_fishing_wharf = 5
     }
     naval_exit_id = 3094
+    min_cold_effect = 0.00
+    max_cold_effect = 0.29
 }
-# ========================================================== Middle East ========================================================== 
-# Modified states: STATE_HAIL, STATE_BAGHDAD, STATE_BASRA, STATE_MOSUL, STATE_DEIR_EZ_ZOR, STATE_SYRIA, STATE_TRANSJORDAN
+
+
+STATE_BAHRAIN = {
+    id = 4000
+    subsistence_building = "building_subsistence_pasture"
+    provinces = { "x505AE0" }
+    prime_land = { x505AE0 }
+    city = "x505AE0"
+    port = "x505AE0"
+    farm = "x505AE0"
+    mine = "x505AE0"
+    wood = "x505AE0"
+    arable_land = 5
+    arable_resources = { "building_livestock_ranch" "building_tobacco_plantation" }
+    capped_resources = {
+        building_fishing_wharf = 4
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 40
+    }
+    naval_exit_id = 3046
+}
 
 STATE_KUWAIT = {
     id = 4130
@@ -806,28 +919,6 @@ STATE_KUWAIT = {
     resource = {
         type = "building_oil_rig"
         undiscovered_amount = 80
-    }
-    naval_exit_id = 3046
-}
-
-STATE_BAHRAIN = {
-    id = 4000
-    subsistence_building = "building_subsistence_pasture"
-    provinces = { "x505AE0" }
-    prime_land = { x505AE0 }
-    city = "x505AE0"
-    port = "x505AE0"
-    farm = "x505AE0"
-    mine = "x505AE0"
-    wood = "x505AE0"
-    arable_land = 5
-    arable_resources = { "building_livestock_ranch" "building_tobacco_plantation" }
-    capped_resources = {
-        building_fishing_wharf = 4
-    }
-    resource = {
-        type = "building_oil_rig"
-        undiscovered_amount = 40
     }
     naval_exit_id = 3046
 }

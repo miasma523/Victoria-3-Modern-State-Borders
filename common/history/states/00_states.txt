@@ -148,7 +148,7 @@ STATES = {
 	s:STATE_BASRA = {
 		create_state = {
 			country = c:TUR
-			owned_provinces = { xDABB9C x00F060 x68C89A xDB6370 x6CBE21 x807060 x7CAD29 x2050E0 x93CB74 xF1BF17 x88ADC8 x9F9CCA xBE6A23 x1D7F5E x1CC9CC xFE18C1 x41F864 }
+			owned_provinces = {    xDB6370 x6CBE21 x807060 x7CAD29 x2050E0 x93CB74 xF1BF17 x88ADC8 x9F9CCA xBE6A23 x1D7F5E x1CC9CC xFE18C1 x41F864 }
 		}
 
 		add_homeland = cu:mashriqi
@@ -1007,11 +1007,6 @@ STATES = {
 			country = c:UCA
 			owned_provinces = { xDEC8D3 x464F6A x0F5049 xBD8628 xA9090A x78C465 xD9BEFE xD030C0 x42124E xB2E11E x50B040 x2D4EB6 x5449D0 x6D71DA x702CD9 x65C19A x30E01C x50B0C0 xC67219 xD176F3 xFA4B41 x011E0F }
 		}
-		create_state = {
-			country = c:GBR
-			owned_provinces = { xD0B040 x02073E x7D333F }
-			state_type = unincorporated
-		}
 		add_homeland = cu:mayan
 		add_homeland = cu:central_american
 	}
@@ -1081,7 +1076,7 @@ STATES = {
 	s:STATE_ECUADOR = {
 		create_state = {
 			country = c:ECU
-			owned_provinces = { x92111D x71A577 x464276 x755FE4 x7EC991 x248C22 x55DF94 xFD39FD xEB4AA0 xC08050 xC962DE x697D35 x5A704F x29EE91 xC8F0FB xC00050 xFF2114 x08149E x0582C9 x60C210 x2F44A7 x98A7D9 x15959C x4000D0 x10BCFE x1A243F x9C2C85 x459CD5 xE3A387 xAAA314 x071415 x1B533D }
+			owned_provinces = { x92111D x71A577 x464276 x755FE4 x7EC991 x248C22 x55DF94 xFD39FD xEB4AA0 xC08050 xC962DE x697D35 x5A704F x29EE91 xC8F0FB xC00050 xFF2114 x08149E x0582C9 x60C210 x2F44A7 x98A7D9 x15959C x4000D0 x10BCFE x1A243F x9C2C85 x459CD5 xE3A387      xAAA314      x071415       x1B533D  }
 		}
 		add_homeland = cu:north_andean
 		add_homeland = cu:quechua
@@ -1752,11 +1747,6 @@ STATES = {
 		}
 
 		create_state = {
-			country = c:MLD
-			owned_provinces = { x95AAA3 }
-		}
-
-		create_state = {
 			country = c:GBR
 			owned_provinces = { x5B5C22 }
 		}
@@ -1799,11 +1789,6 @@ STATES = {
 			country = c:OMA
 			owned_provinces = { x0DC972 }
 		}
-		create_state = {
-			country = c:BHN
-			owned_provinces = { x505AE0 x2768F8 xEF5020 }
-		}
-
 		add_homeland = cu:bedouin
 	}
 	s:STATE_YEMEN = {
@@ -1868,20 +1853,6 @@ STATES = {
 				xE02F10 x6B6FCF x366D0F x63F919 xA4C378 x2BB939 x08502B x7062D6 x18F33E xEE9F2D xD52D82 x91E57E x91AD7F xCB2DDE x181E0E xF57E66
 			}
 		}
-		create_state = {
-			country = c:POR
-			owned_provinces = {
-				x7486F1
-			}
-			state_type = unincorporated
-		}
-		create_state = {
-			country = c:KBU
-			owned_provinces = {
-				x7B55A9 x6D295A x97F797 x5A627D xEB469A x9933B7 x04FDE5 x146701
-			}
-		}
-
 		add_homeland = cu:fulbe
 		add_homeland = cu:mande
 		add_homeland = cu:dyula
@@ -1955,7 +1926,7 @@ STATES = {
 	s:STATE_GABON = {
 		create_state = {
 			country = c:FNG
-			owned_provinces = { x46DE71 xA22CB6 xB25786 x8D528D x683118 x9EC4DA x27723A x819A60 xC0A090 xE31261 xD76706 x53FB46 x79DFE3 x0F5F7D x6B44DE xCD7A34 xA26A13 x3BD4AD x3DD6EF x402090 x2F5442 x12572A xDE26DB xE8DC57 x88674A xD4438C x7AC766 xC25A2B x5D3B7C x2E8386 x66BBD4 xC46F31 xFC7E53 x40A090 x271A16 x534DEC x4DA171 x86E43C xCD570F x75A079 x4A0409 }
+			owned_provinces = { x46DE71 xA22CB6 xB25786 x8D528D x683118 x9EC4DA x27723A x819A60 xC0A090 xE31261 xD76706 x53FB46 x79DFE3 x0F5F7D x6B44DE xCD7A34 xA26A13    x2F5442 x12572A xDE26DB xE8DC57 x88674A xD4438C x7AC766 xC25A2B x5D3B7C x2E8386 x66BBD4 xC46F31 xFC7E53 x40A090 x271A16 x534DEC x4DA171 x86E43C xCD570F x75A079 x4A0409 }
 		}
 		create_state = {
 			country = c:LNG
@@ -2334,18 +2305,8 @@ STATES = {
 	}
 	s:STATE_GUAYANA = {
 		create_state = {
-			country = c:NET
-			owned_provinces = { xF17CCC xA08011 xDBF640 x50D012 x29D96A xE18467 xDB86CE xE8D6CB xE6BBD3 xA9777B xF6408F x063557 xA299AE x210190 x771D68 xD8362B xF1E3BF x4B427A x0753FE x19A3D9 xC2E46E x58ABBF x3EC2E7 xB6F7B4 x43E136 x102B13 xCD1A5A x822364 x27E268 }
-			state_type = unincorporated
-		}
-		create_state = {
-			country = c:FRA
-			owned_provinces = { x80C050 x705AB9 x439BC2 x8C64ED x61BE2C xC591AC x049E29 x20DD27 xA082D3 xF23696 xF20136 x148FB5 x9F0090 }
-			state_type = unincorporated
-		}
-		create_state = {
 			country = c:GBR
-			owned_provinces = { xA22A4C xBB88B5 x218011 x1F5190 x6B802F xA52CE3 xE600F3 xA00111 x734F81 x8E31E8 x7B4B5E x63ABD4 x3A069F x24A66B x719492 x41552E x4AE8F7 x9A88B5 xB21306 xB1960A x805A8C x518580 xC0C0D0 xADE6C2 xE85635 x9FEDF7 xAA1153 x6816FF x350473 xFAE8C5 xB3512B xD0678B xD0BA2B xE7864B xA350D5 x6C6251 }
+			owned_provinces = { xA22A4C xBB88B5 x218011 x1F5190 x6B802F xA52CE3 xE600F3 xA00111 x734F81 x8E31E8 x7B4B5E x63ABD4                         }
 			state_type = unincorporated
 		}
 
@@ -2399,7 +2360,7 @@ STATES = {
 	s:STATE_GUAVIARE = {
 		create_state = {
 			country = c:CLM
-			owned_provinces = { xBFC026 xE7DB4E xA4D7FD x63BA94 xA00A42 xF316AD xB0F917 x015D54 xA1FB22 x4F5134 x8B753A x761C4A xD059AD x89D37F x669FB8 xDBD6CD xC7DE48 x7D5F4D xBFBF90 x1660F7 x536F2E xF29A1C x806C0E x68405D xA83B03 x1F1013 x8893CF x5ED90D xFDBB57 x7FA37C x41165C x0A06A1 xBCAE7D xB5D64F x3A1BE1 xFA3784 x5E24AF x624114 x081F1F x7FE7D9 x9C615E x2E83FB xB6803E xB8F55A xB72566 x5F5042 x87A7C2 x7C8277 x1BD001 x5BE60D xD9DA42 xEF218E x21A132 xF4E257 x404090 xBD3DDF xF7FB49 xFACBFF x0C79C5 x9E7C6B x32C120 x3681E2 xCD80E1 xCED0AA xE17FAB x2F9833 x4B7075 xFBE509 x0864EA x7C17AA x2733EA x101CF9 xC3518E x9E040A x87563D x99E641 xF0F246 x41EF25 xA287D5 x005ED2 x5CE536 x675E58 xB4681D x46C0F4 x79DA6F x64BDBB x587F83 x17F9D8 x00004B xC1A766 xD43FB6 xB44C66 x2B8932 x0F4006 x33B24B x59B14F x5446E9 x17DB7C xE2A23C x184708 x7909D1 x36B0E7 xE8A35E x5E5878 x85CA31 x9DC0EA x40C011 x2366C0 xB9A5D6 x209D5E xD35697 x2A34E6 x62DF1F x498989 x8AB6F4 x1E43F2 x72EC48 xDA8750 x85EFF0 x95FAE9 x84BF70 xAFEEFC xA14E69 x9B45DE }
+			owned_provinces = { xBFC026 xE7DB4E xA4D7FD x63BA94 xA00A42 xF316AD xB0F917 x015D54 xA1FB22 x4F5134 x8B753A x761C4A xD059AD x89D37F x669FB8 xDBD6CD xC7DE48 x7D5F4D xBFBF90 x1660F7 x536F2E xF29A1C x806C0E x68405D xA83B03 x1F1013 x8893CF x5ED90D xFDBB57 x7FA37C x41165C x0A06A1 xBCAE7D xB5D64F x3A1BE1 xFA3784 x5E24AF x624114 x081F1F x7FE7D9 x9C615E x2E83FB xB6803E xB8F55A xB72566 x5F5042 x87A7C2 x7C8277 x1BD001 x5BE60D xD9DA42 xEF218E x21A132 xF4E257 x404090 xBD3DDF xF7FB49 xFACBFF x0C79C5 x9E7C6B x32C120 x3681E2 xCD80E1 xCED0AA xE17FAB x2F9833 x4B7075 xFBE509 x0864EA x7C17AA x2733EA x101CF9 xC3518E x9E040A x87563D x99E641 xF0F246 x41EF25 xA287D5 x005ED2 x5CE536 x675E58 xB4681D x46C0F4 x79DA6F x64BDBB x587F83 x17F9D8 x00004B xC1A766 xD43FB6 xB44C66 x2B8932 x0F4006 x33B24B x59B14F x5446E9 x17DB7C xE2A23C x184708 x7909D1 x36B0E7 xE8A35E x5E5878 x85CA31 x9DC0EA           x72EC48 xDA8750 x85EFF0   xAFEEFC   }
 		}
 
 		add_homeland = cu:north_andean
@@ -2513,14 +2474,6 @@ STATES = {
 	}
 	s:STATE_AMAZONAS = {
 		create_state = {
-			country = c:CLM
-			owned_provinces = {
-				xB62AF0 x91C728 xF9125F xA837D2 x36D9EF xC45530 x4A16EA x43D729 x237C27 x23EFD7 xACEB79 x48171B xE14B14 xE60BF7 xED3292 xFFE4C1 x5C2AA8 xC04090 x45EED6 x717A55 x4D1CA6 xA58C2D xEDAC7C x2EE626 x5820C3 x8F7DE4 x71D3B4 x18AF1A x8899C3 xE0A9E2 x211F43 xE2A941 x1F56AE xCEDA54 xC53B26
-			}
-			state_type = unincorporated
-		}
-
-		create_state = {
 			country = c:PRA
 			owned_provinces = {
 				x0A49A7 xA8E4E8 x4370B4 x9752DF x87087A xA9FD52 x569250
@@ -2533,27 +2486,30 @@ STATES = {
 		}
 		# NPU - x14EE0B x2A5962 x2B8C6E x2F15DF x2F69F7 x36E83E x3FA0FB x40C090 x4315D5 x47D820 x5C39FF x645927 x6A1760 x6C2ED1 x817AFB x8BD00A xABA7B1 xC886E3 xE2B0B7 xE5EF82 xE8D3C3 xF3946E xF47364 xF7FD32 xF97E89 xFC29D0 xFCD456
 		# SPU - x2404C7 x2AF127 x4751E8 x4C2A62 x6809E1 x7CD52C x83B1BA x8A5A62 x8F231D x9AE5DE xA88EBF xB29291 xB43B72 xBC7468 xCF9E9F xE8E12A xEC140B xF192D6 xFC221C
-		create_state = {
-			country = c:BOL
-			owned_provinces = {
-				x14EE0B x2A5962 x2B8C6E x2F15DF x2F69F7 x36E83E x3FA0FB x40C090 x4315D5 x47D820 x5C39FF x645927 x6A1760 x6C2ED1 x817AFB x8BD00A xABA7B1 xC886E3 xE2B0B7 xE5EF82 xE8D3C3 xF3946E xF47364 xF7FD32 xF97E89 xFC29D0 xFCD456 x2404C7 x2AF127 x4751E8 x4C2A62 x6809E1 x7CD52C x83B1BA x8A5A62 x8F231D x9AE5DE xA88EBF xB29291 xB43B72 xBC7468 xCF9E9F xE8E12A xEC140B xF192D6 xFC221C
-			}
-			state_type = unincorporated
-		}
 		add_homeland = cu:amazonian
 		add_claim = c:BRZ
 	}
 	s:STATE_ACRE = {
-		# NPU - x06E343 x0BEC9D x20BB6B x449875 x5434FE x562DA4 x7949EB x897E6F xA296AF xB7152C xC4B4CD xD45C4D xDDB34E xF77646 xFD1ADF xFF2E3D
-		# SPU - x174A88 x2C1E28 x41C0D0 x46F090 x5720BB x5C413B x93D464 x9A5667 xAB73D1 xF23C51 xF605CB xFA73DA xFDB1E8
+		# NPU - "x06E343" "x0BEC9D" "x20BB6B" "x449875" "x5434FE" "x562DA4" "x7949EB" "x897E6F" "xA296AF" "xB7152C" "xC4B4CD" "xD45C4D" "xDDB34E" "xF77646" "xFD1ADF" "xFF2E3D"
+		# SPU - "x174A88" "x2C1E28" "x41C0D0" "x46F090" "x5720BB" "x5C413B" "x93D464" "x9A5667" "xAB73D1" "xF23C51" "xF605CB" "xFA73DA" "xFDB1E8"
 		create_state = {
-			country = c:BOL
-			owned_provinces = {
-				x06E343 x0BEC9D x20BB6B x449875 x5434FE x562DA4 x7949EB x897E6F xA296AF xB7152C xC4B4CD xD45C4D xDDB34E xF77646 xFD1ADF xFF2E3D x174A88 x2C1E28 x41C0D0 x46F090 x5720BB x5C413B x93D464 x9A5667 xAB73D1 xF23C51 xF605CB xFA73DA xFDB1E8
+			country = c:NPU
+			owned_provinces = { 
+				"x06E343" "x0BEC9D" "x20BB6B" "x449875" "x5434FE" "x562DA4" "x7949EB" "x897E6F" "xA296AF" "xB7152C" "xC4B4CD" "xD45C4D" "xDDB34E" "xF77646" "xFD1ADF" "xFF2E3D"
 			}
 			state_type = unincorporated
 		}
+		create_state = {
+			country = c:SPU
+			owned_provinces = { 
+				"x174A88" "x2C1E28" "x41C0D0" "x46F090" "x5720BB" "x5C413B" "x93D464" "x9A5667" "xAB73D1" "xF23C51" "xF605CB" "xFA73DA" "xFDB1E8"
+			}
+			state_type = unincorporated
+		}
+		
+		add_homeland = cu:south_andean
 		add_homeland = cu:amazonian
+		add_homeland = cu:amazonic
 	}
 	s:STATE_GOIAS = {
 		create_state = {
@@ -2577,24 +2533,10 @@ STATES = {
 	}
 	s:STATE_MATO_GROSSO = {
 		create_state = {
-			country = c:PRG
-			owned_provinces = {
-				x68C4E1 xA4ABA2 xC26C9C xA44544 x9D3615 xFCE4EB x140CF6 x5806B4 xEA47DD x433385 xBC53A5
-			}
-			state_type = unincorporated
-		}
-		create_state = {
 			country = c:BRZ
 			owned_provinces = {
         		x35A513 xF02F76 x4D9D8F x86AA33 x60720A xC6CED2 x2B1252 x40A662 xF80839 x1F354A xBB6F3F x3F2C86 xABA285 x1829A5 x643D81 x7BFBFD x561F28 x6696CA x364BA6 x277DD3 x313D66 xE18406 x4AE149 x75CEE8 x41CAAA x4045E7 xBE0073 x81412E x5A9A8E x1CF67D xC84C89 x724C74 xEFAE40 xEB26F2 xF952C1 x9ED33B xAECD87 x4F2BDA x5A3296 x5014D8 xE72C6E x2B826F xCEB8CB x11330B x405F17 x69DFC4 x01BCE8 x29C483 x15BFE8 x0E4B34 x9AD896 xAF2A17 x3D90CB x754421 x96AF4C x776B49 xABFA19 x4EA25F xF53054 x4236E9 xCFC8B9 xFA2457 xC7ED83 x6EBBB7 x93EE28 x1E7015 xA5E152 x10504F x71D9D7 x0F0F7E xB2B9BA x27C08F xE3AA75 xB26BED xA18C78 x22E97D xDD69F8 x88DD4E x1774C8 x9D43CF xE67FA7 x4B18FB x25C093 x3C8A04 xD5C3C8 x1DF7C9 x04B286 xD38892 xC67143 xEB9C41 xC8BE47 xA28D6D x34DF8A x37A4BA xBA3D90 xA8A2F7 x0141D0 xC48D73 x3CD803 xF9BA26 xF2431F xFB873A x56393C x2C6278 xCF7DCB x4A5BBF xF6D554 x51D595 xCC1C10 x6FD2AB xA5B966 x760CE7 xB3B0D7 xA6DF31 x2A97C3 xEF9BED x8FBAD0 x92C628 xF3DE48 xBF2031 x67F461 x738424 x0656BC x919690 x87D837 x5B1757 x17D536 x11FB67 x9857EB x2FB187 x90374C xC6C424 x7929C2 xA27083 x0D1245 xF66667 xDCD39F x7A5DE0 x93F111 xD247D2 xAF60BB xFD215B x2B9070 x01DA65 xE11FD3 x0787AA x0A7262 x00908F xDEAB1B x040C17 xD86D1A x97E7EB x980045 xA7C769 xA199C6 x22EC82 xD3ACD6 x52A4E3 x82D74F xA8D34F x60F2BD x91B508 x8AEF71 x75C6D7 x8EFA19 xECCFD7 x184722 x5ADB44 xDBB71B x3A3CE3 x89892F x182380 xE02E9A xBA4B7C xAB972A xCFCEB4 x4F11D7 xE8512C x50F389 x86F093 xE9C5E4 x2AE17E xDE5BE5 xF714FC xB977BC xD0223C xCD6F40 x2A23E9 xDD8728 x5DDBCA x7E10B1 x857B07 x3880D4 x2ACD4C x2AD465 xD331D4 x4D8530 x409970 xB9F1FF xFB9C08 x0F1505 x2E7F13 x9E0077 x758198 x1C1B7D x2CDDD0 x618E48 xCDF95A x478475 x98A3E2 x17675E x265206 x5A6439 x6506ED xCA0FAC xF9F924 x987D0C xA61CC9 x1C92E2 x26F90F xFD8937 x42A2E2 xFB3C67 x0076E6 x861B98 x53D7A6 xA4140F x25BD9D xFC7A98 xA3DC23 xF113B9 xC9955F x1AADD5 xD0336A xA85298 xDF45EF x647BCC x83B7C6 x214090 xD10967 x6C5723 xE70FB1 x1CCABD x5D0E06 xC585D3 xFF1B33 x9B7537 x8D8F6C xD8956A x70F4E3 x5A4A14 xABFB77 x62E369 xF88DAD xD4D11B x12B65A x4EB3AA x976874 xD370AE x0C5436 x41EA08 xA1AF7C x5AC0B3 x6A5AAF x9C7C22 x96CEB1 xA25E6F x3EA80A x7E7888 x1C5644 x0934A4 x8B778F xA30D13 xBBB067 xDFF7B7 xC2EEA7 x1915D6 x7CD432 xD247CC xB347D6 xE1B118
 			}
-		}
-		create_state = {
-			country = c:BOL
-			owned_provinces = {
-        		xB78A12 x68945C xA6F2B7 x3DE3B3 x3B9107
-			}
-			state_type = unincorporated
 		}
 		add_homeland = cu:brazilian
 		add_homeland = cu:paulista
@@ -2879,10 +2821,6 @@ STATES = {
 	}
 	s:STATE_JUJUY = {
 		create_state = {
-			country = c:BOL
-			owned_provinces = { x02AD51 x0643B5 x0D83A7 x15263F x155297 x2040F0 x239211 x245987 x2D4E45 x2F5C46 x35DA48 x369CE3 x3DEF82 x402B62 x40F4EB x45BE94 x463063 x4C03D0 x829F7D x8D1ED0 x90F196 x98DD14 xA94375 xAB88AD xB01D65 xC3F7F6 xC9249D xCA4A31 xD2B642 xDF0030 xDF80F0 xE6ADAE }
-		}
-		create_state = {
 			country = c:ARG
 			owned_provinces = { x204070 x2080F0 x256EF2 x5CCB77 x5F3E39 x702282 x8C37BE x92E924 xA3EF4A xAB66CC xC0183E xC11533 xE6D25C xEAB107 }
 		}
@@ -2953,7 +2891,7 @@ STATES = {
 		create_state = {
 			country = c:SLK
 			owned_provinces = {
-				x78955F x8D3309 x3618F8 x5BA7C2 xB8B2B8 x977A70 xD88028 x9806EE x92226D x8DFAB2 x62F8C0 xAB76FA x350B0F xCA8971 xB0E4AA xD2DD34 x1BC85D xCC30AA x1205C7 xEC5162 x3F684C xA8029D x706090 xFA990A xA5B2DA xB180F2 x06CB06
+				 x8D3309 x3618F8 x5BA7C2 xB8B2B8    x92226D x8DFAB2    xCA8971      xEC5162 x3F684C xA8029D x706090 xFA990A xA5B2DA xB180F2 x06CB06
 			}
 		}
 
@@ -4079,7 +4017,7 @@ STATES = {
 		}
 		create_state = {
 			country = c:GBR
-			owned_provinces = { x335389 x89337A x445B6C x5299CA x70F001 xF0F001 x707080 xD496B1 x446C63 x606060 x89334D }
+			owned_provinces = { x335389 x89337A x445B6C x5299CA x70F001 xF0F001   x446C63 x606060 x89334D }
 			state_type = unincorporated
 		}
 		create_state = {
@@ -4287,12 +4225,8 @@ STATES = {
 			owned_provinces = { x217021 x24EF26 x3FDA5A x808216 x874936 x964219 xA875F3 xD107A3 xF469BC xFD692B  }
 		}
 		create_state = {
-			country = c:CHT
-			owned_provinces = { x2FF385 x5A0252 xF8D822 x00161D x504561 x150D2C xF48515 x1F1AF7 x963360 x37C3E4 }
-		}
-		create_state = {
 			country = c:LAD
-			owned_provinces = { xD71AAB x6326A6 xCDB7DB xB0FE2D x07D342 xF28F90 x15F552 x2969A3 xB4AA65 xD25436 x43B99F x9666D9 xAA60FC x72F7C2 xB637A4 x56684E xCCD333 xC49B8C x2B6E7C x2D5D46 x5990A7 xEDCC3E x21F020 xA09736 x6AA44A x2DDFDB x18CED8  }
+			owned_provinces = { xD71AAB           x9666D9 xAA60FC x72F7C2 xB637A4 x56684E xCCD333 xC49B8C x2B6E7C x2D5D46 x5990A7 xEDCC3E x21F020 xA09736 x6AA44A x2DDFDB x18CED8  }
 		}
 		add_claim = c:BIC
 		add_claim = c:KAS
@@ -4483,11 +4417,6 @@ STATES = {
 		add_homeland = cu:hindustani
 	}
 	s:STATE_TENASSERIM = {
-		create_state = {
-			country = c:BIC
-			owned_provinces = { x9381F1 xB36203 x94B7B9 x3911C1 xFE3639 xD0EF60 x1BB979 x169A4D x9F6BAC x958E99 x59E0CA x3F4145 }
-			state_type = unincorporated
-		}
 		create_state = {
 			country = c:SIA
 			owned_provinces = { x8000B0 xA060D0 x47B039 x2160CF x9E6CEE xD070DF xC0362D x289F37 x5070E0 x31852E xC6D6FB x7F8C95 xFB4ADA xBE9208 x6D56E2 x173AAB x2231CD }
@@ -4706,7 +4635,7 @@ STATES = {
 		}
 		create_state = {
 			country = c:POR
-			owned_provinces = { x4EE71E x3CCE91 x7F4592 x908090 x929145 x7D205E}
+			owned_provinces = {    x908090 x929145 x7D205E}
 			state_type = unincorporated
 		}
 		create_state = {
@@ -4728,7 +4657,7 @@ STATES = {
 		}
 		create_state = {
 			country = c:GBR
-			owned_provinces = { xC00130 x8080B0 x08673B }
+			owned_provinces = {  x8080B0 x08673B }
 			state_type = unincorporated
 		}
 		create_state = {
@@ -4745,7 +4674,7 @@ STATES = {
 	s:STATE_NORTH_BORNEO = {
 		create_state = {
 			country = c:BRU
-			owned_provinces = { x800170 xE9FB27 x91B40F x0141B0 x278E1E x6D3CF9 xF61121 x905338 x242519 x26DE63 xEF6FBE xFC8025 x9E0616 x1C6623 x8041B0 xC65120 x0F01DC x762FBA xE66512 x002310 x61FE7A xFB18B8 xDD9CFE xF2BC79 x6FEE71 x763646  x965EF0 xC531AE xB689E6 xD0AC5F }
+			owned_provinces = {  xE9FB27 x91B40F x0141B0 x278E1E x6D3CF9 xF61121 x905338 x242519 x26DE63 xEF6FBE xFC8025 x9E0616 x1C6623 x8041B0 xC65120 x0F01DC x762FBA xE66512 x002310 x61FE7A xFB18B8 xDD9CFE xF2BC79 x6FEE71 x763646  x965EF0 xC531AE xB689E6 xD0AC5F }
 		}
 		create_state = {
 			country = c:SUL
@@ -5024,7 +4953,7 @@ STATES = {
 		create_state = {
 			country = c:BMB
 			owned_provinces = {
-				x5C7C1D xBF5420 xBE2516 x7DA49F x3EEA34 xF2A85D xB6C420 x596FF5 x224E12 x773C55 xF294D4 xA0E030 x9898C5 x2AFF3B xBE2801 xAA2629 xA8795C x71C5D6 x541B6A x795579 x9BBF16 x194501 x35B380 xDE3A4D x434520 xB98531 x74BC07 x3B7CF3 xC03E0B x340195 x64393D xD2E030 x23CB5A x644F6A xEFAC92 x83B741 xCF3A49 xEC5E35
+				x5C7C1D xBF5420 xBE2516 x7DA49F x3EEA34 xF2A85D xB6C420 x596FF5 x224E12 x773C55 xF294D4 xA0E030 x9898C5 x2AFF3B xBE2801 xAA2629 xA8795C x71C5D6 x541B6A x795579 x9BBF16 x194501 x35B380 xDE3A4D x434520 xB98531 x74BC07 x3B7CF3 xC03E0B x340195 x64393D xD2E030     xCF3A49 xEC5E35
 			}
 		}
 		create_state = {
@@ -5033,13 +4962,6 @@ STATES = {
 				xC46105 x99BE2B x9C00BD x8D8AA7 xA1E594 xD97719 x3D5129 x99B828 x7CA3C6 xF94CAC x9625E6 xA99CF3 x525175 x872195
 			}
 		}
-		create_state = {
-			country = c:MRV
-			owned_provinces = {
-				x806329 x276350 x82E9A5 x52BDB8 x8EF620 x4E5483 x701744 x2160B0
-			}
-		}
-
 		add_homeland = cu:lunda
 		add_homeland = cu:chewa
 		add_homeland = cu:lacustrine_bantu
@@ -5049,13 +4971,6 @@ STATES = {
 			country = c:EGY
 			owned_provinces = { x9970A0 x48573C x64B77C x409D6F x7090A0 xE64992 x140193 x0EBF6B xE00AC4 xF786F9 x593F30 x035501 x03442D x9E4472 x59AB39 x569C7E xEC9D04 x70A072 xEB1C6A xC5D429 x5D45FC x66F6C3 x1B0B1E }
 		}
-		create_state = {
-			country = c:AWS
-			owned_provinces = {
-				x40E050 x9B6C39 x3EE4D1 x9E8FDD xA07E70
-			}
-		}
-
 		add_homeland = cu:tigray
 		add_homeland = cu:afar
 	}
@@ -5814,11 +5729,6 @@ STATES = {
 	}
 	s:STATE_SOUTH_CAMEROON = {
 		create_state = {
-			country = c:SIL
-			owned_provinces = { x902089 }
-			state_type = unincorporated
-		}
-		create_state = {
 			country = c:POR
 			owned_provinces = { xC02050 }
 			state_type = unincorporated
@@ -5951,13 +5861,6 @@ STATES = {
 			}
 		}
 		create_state = {
-			country = c:SIL
-			owned_provinces = {
-				x7B561C xB07040
-			}
-			state_type = unincorporated
-		}
-		create_state = {
 			country = c:SRR
 			owned_provinces = {
 				x269443 x186409 x969FBB x8587D6 x656C64 xA90C4B xB6C103
@@ -6020,13 +5923,6 @@ STATES = {
 				xBE6FEE x1A084B xBFA16B x9E9742 x88FAD4 x904EBE x41C070 xE882CE xE1E455 x85695F xBBCA32 xFF0EF1 xDE0EDE x552449 x279045 xE0EB02 xB1F868 x3CED3D x11A090 x5B124F x7ACC38 xCD31DB
 			}
 		}
-		create_state = {
-			country = c:BST
-			owned_provinces = {
-				xF06050 x6DB7E8 xE1EAA4 x8C39B6 xD121F1 xB6892A x3B4B19
-			}
-		}
-
 		add_homeland = cu:sotho
 		add_homeland = cu:zulu
 	}
@@ -6073,12 +5969,6 @@ STATES = {
 			country = c:PDI
 			owned_provinces = {
 				x50A011 x0591EA x927F5A xDF169D x452304 x972FB2 x73CDE8 x7470A2 xBD0AEB x9037B0 xDC7726
-			}
-		}
-		create_state = {
-			country = c:SWZ
-			owned_provinces = {
-				xA30505 x90A090 x884936
 			}
 		}
 		create_state = {
@@ -6177,7 +6067,7 @@ STATES = {
 		create_state = {
 			country = c:PLY
 			owned_provinces = {
-				xF1DBF3 x998293 x9A79DC x0181B0 xA000B0 xcbc996 x998293 x59885e x888659 x98c3c6 x98c69c xc6b798 x5e2464 x643424 xba6e55 xf1dbf3 x887771 xdbae9f x2a4340 x728871 x718885 x42432a x2c2e13 x54bb3d x7d7d62
+				xF1DBF3 x998293  x0181B0 xA000B0 xcbc996 x998293 x59885e x888659 x98c3c6 x98c69c xc6b798 x5e2464 x643424 xba6e55 xf1dbf3 x887771 xdbae9f x2a4340 x728871 x718885 x42432a x2c2e13 x54bb3d x7d7d62
 			}
 		}
 
@@ -7152,7 +7042,7 @@ STATES = {
 	s:STATE_SHAOZHOU = {
 		create_state = {
 			country = c:CHI
-			owned_provinces = { xA613C9 xE6F815 xF070E0 xD2A4C7 x12F28E x242A48 xF7C5ED x40D43A x07C8D6 x8D6A1E xEA597E x9C3F91 xACD8B5 x4CF229 x845B19 xEAB2D0 x12DF0F xDFB220 x31B061 xAADB15 xCD4039 xA0C90D xB03161 }
+			owned_provinces = { xA613C9 xE6F815 xF070E0 xD2A4C7 x12F28E x242A48 xF7C5ED x40D43A x07C8D6 x8D6A1E xEA597E x9C3F91 xACD8B5 x4CF229 x845B19 xEAB2D0 x12DF0F xDFB220 x31B061 xAADB15 xCD4039 xA0C90D  }
 		}
 
 		add_homeland = cu:yue
@@ -7300,12 +7190,6 @@ STATES = {
 			country = c:CHI
 			owned_provinces = { x7131E0 xA9B6D4 x19FD82 xB0B061 x2BDE7B x9A21B1 xC77200 x4E581C x477755 xF0B061 x85E0D4 xFEBFD5 x260389 x62BF42 xCB457A x30B0E0 x156AC0 xA92B88 xDC137A x3131E0 x475968 x489AB0 x2C4C48 xF98B04 x8C9358 }
 		}
-		create_state = {
-			country = c:POR
-			owned_provinces = { xB031E0 }
-			state_type = unincorporated
-		}
-
 		add_homeland = cu:yue
 		add_homeland = cu:min
 		add_homeland = cu:han
@@ -7979,7 +7863,7 @@ STATES = {
 	s:STATE_KHARKOV = {
 		create_state = {
 			country = c:RUS
-			owned_provinces = { x0708A3 x0B484F x270CD8 x2C6090 x36D880 x3ACCE8 x7EAE07 x817D22 xBCC260 xC482AD xCB4129 xCD72A1 xDAAE11 xE08061 xE682D3 xE6CADD xFC92C5 x0319ED x04E110 x1458A6 x14786A x1CB8D8 x3C304D x46BD2E x4C5706 x628FBE x9C070F xA0A57F xAD965B xBBC6BF xBC52ED xD0DA95 xF061E0 xFA0D5E }
+			owned_provinces = { x0708A3 x0B484F x270CD8 x2C6090 x36D880 x3ACCE8 x7EAE07 x817D22 xBCC260 xC482AD xCB4129 xCD72A1 xDAAE11 xE08061 xE682D3 xE6CADD xFC92C5 x0319ED x04E110 x1458A6 x14786A x1CB8D8  x46BD2E   x9C070F  xAD965B   xD0DA95  xFA0D5E }
 		}
 
 		add_homeland = cu:ukrainian
@@ -8314,7 +8198,7 @@ STATES = {
 	s:STATE_EAST_PRUSSIA = {
 		create_state = {
 			country = c:PRU
-			owned_provinces = { x1E73B9 x2399A2 x40A0A0 x4121A0 x47C900 x5428E6 x6E8875 x72FDF3 x7A6061 x7D6DC3 x975566 x981EBE x9FD037 xABC4AE xAEA6D6 xBF9F20 xC020A0 xC04521 xEEF586 }
+			owned_provinces = {     x47C900 x5428E6 x6E8875 x72FDF3 x7A6061 x7D6DC3   x9FD037 xABC4AE xAEA6D6 xBF9F20  xC04521 xEEF586 }
 		}
 
 		add_homeland = cu:north_german
@@ -8851,7 +8735,7 @@ STATES = {
 	s:STATE_TAURIDA = {
 	    create_state = {
 	    	country = c:RUS
-	    	owned_provinces = { x055C67 x0EBC1D x19213B x5AB195 x637D8D x7020DF x7141E0 x71E0E0 x76E2A3 x87109C xAD4F1C xB06935 xC262E0 xCFBD13 xF0E061 x000AE0 x135B1E x35FCF1 x4202ED x580D2A x58331B x8A09FD xA1BAF7 xB69E4B xE6C06A xF06161  }
+	    	owned_provinces = {    x5AB195 x637D8D x7020DF     xAD4F1C    xF0E061 x000AE0 x135B1E x35FCF1 x4202ED x580D2A x58331B x8A09FD xA1BAF7 xB69E4B xE6C06A xF06161  }
 	    }
 	    add_homeland = cu:russian
 	    add_homeland = cu:ukrainian
@@ -9132,9 +9016,10 @@ STATES = {
 		}
 	    add_homeland = cu:tibetan
 	}
-	
+
+	# ==== Merged user custom states / islands / branched states ====
+
 	# ========================================================== South America ========================================================== 
-	# Edited: STATE_ECUADOR, STATE_GUINIA, STATE_GUAYANA, STATE_AMAZONAS, STATE_MATTO_GROSSO, STATE_JUJUY, STATE_ARAUCANIA,
 
 	s:STATE_ISLAS_GALAPAGOS = {
 		create_state = {
@@ -9149,7 +9034,7 @@ STATES = {
 		add_claim = c:SPU
 		add_claim = c:BOL
 	}
-	
+
 	s:STATE_ECUADOR_AMAZONIA = {  
 		create_state = {
 			country = c:ECU
@@ -9165,7 +9050,7 @@ STATES = {
 		add_claim = c:SPU
 		add_claim = c:BOL
 	}
-	
+
 	s:STATE_TIERRA_DEL_FUEGO = {
 		create_state = {
 			country = c:SLK
@@ -9190,7 +9075,7 @@ STATES = {
 		add_claim = c:BOL
 		add_claim = c:CHL
 	}
-	
+
 	s:STATE_SURINAME = {
 		create_state = {
 			country = c:NET
@@ -9202,7 +9087,7 @@ STATES = {
 		add_homeland = cu:afro_antillean
 		add_homeland = cu:afro_caribbean
 	}
-	
+
 	s:STATE_FRENCH_GUAYANA = {
 		create_state = {
 			country = c:FRA
@@ -9214,7 +9099,7 @@ STATES = {
 		add_homeland = cu:afro_antillean
 		add_homeland = cu:afro_caribbean
 	}
-	
+
 	s:STATE_GUAYANA_ESEQUIBA = {
 		create_state = {
 			country = c:GBR
@@ -9223,7 +9108,7 @@ STATES = {
 		}
 		add_claim = c:VNZ
 	}
-	
+
 	s:STATE_TRINIDAD_AND_TOBAGO = {
 		create_state = {
 			country = c:GBR
@@ -9231,7 +9116,7 @@ STATES = {
 			state_type = unincorporated
 		}
 	}
-	
+
 	s:STATE_PERUVIAN_AMAZONAS = {
 		create_state = {
 			country = c:NPU
@@ -9252,7 +9137,7 @@ STATES = {
 		add_homeland = cu:amazonic
 		add_claim = c:BRZ
 	}
-	
+
 	s:STATE_COLOMBIAN_AMAZONAS = {
 		create_state = {
 			country = c:CLM
@@ -9270,7 +9155,7 @@ STATES = {
 		add_claim = c:SPU
 		add_claim = c:BOL
 	}
-	
+
 	s:STATE_SELVA = {
 		create_state = {
 			country = c:CLM
@@ -9289,7 +9174,7 @@ STATES = {
 		add_claim = c:SPU
 		add_claim = c:BOL
 	}
-	
+
 	s:STATE_GUAINIA = {
 		create_state = {
 			country = c:CLM
@@ -9304,7 +9189,7 @@ STATES = {
 		add_claim = c:BRZ
 		add_claim = c:CLM
 	}
-	
+
 	s:STATE_PARAGUAYAN_MATO_GROSSO = {
 		create_state = {
 			country = c:PRG
@@ -9320,7 +9205,7 @@ STATES = {
 		add_homeland = cu:amazonic
 		add_claim = c:BRZ
 	}
-	
+
 	s:STATE_BOLIVIAN_MATO_GROSSO = {
 		create_state = {
 			country = c:BOL
@@ -9335,7 +9220,7 @@ STATES = {
 		add_homeland = cu:amazonic
 		add_claim = c:BRZ	
 	}
-	
+
 	s:STATE_BOLIVIAN_JUJUY = {
 		create_state = {
 			country = c:BOL
@@ -9345,10 +9230,19 @@ STATES = {
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
 	}
-	
+
+	# ========================================================== Central America ========================================================== 
+
+	s:STATE_BELIZE = {
+		create_state = {
+			country = c:GBR
+			owned_provinces = { xD0B040 x02073E x7D333F }
+			state_type = unincorporated
+		}
+	}
+
 	# ========================================================== Middle East ========================================================== 
-	# Edited: STATE_HAIL, STATE_BAGHDAD, STATE_BASRA, STATE_MOSUL, STATE_DEIR_EZ_ZOR, STATE_SYRIA, STATE_TRANSJORDAN
-	
+
 	s:STATE_KUWAIT = {
 		create_state = {
 			country = c:TUR
@@ -9358,7 +9252,7 @@ STATES = {
 		add_homeland = cu:mashriqi
 		add_homeland = cu:bedouin
 	}
-	
+
 	s:STATE_BAHRAIN = {
 		create_state = {
 			country = c:BHN
@@ -9368,7 +9262,7 @@ STATES = {
 		add_homeland = cu:bedouin
 		add_homeland = cu:persian
 	}
-	
+
 	s:STATE_QATAR = {
 		create_state = {
 			country = c:BHN
@@ -9377,14 +9271,8 @@ STATES = {
 		
 		add_homeland = cu:bedouin
 	}
-	
-	# ========================================================== West Europe ========================================================== 
-	
-	# Edited : STATE_MECKLENBURG, STATE_SAXONY, STATE_BRANDENBURG, STATE_POMERANIA, STATE_JUTLAND
-	
+
 	# ========================================================== East Europe ========================================================== 
-	
-	# Edited: STATE_LOWER_SILESIA, STATE_POSEN
 
 	s:STATE_KALININGRAD = {
 		create_state = {
@@ -9395,11 +9283,9 @@ STATES = {
 		add_homeland = cu:north_german
 		add_homeland = cu:russian
 	}
-	
+
 	# ========================================================== Russia ========================================================== 
-	
-	# States edited: STATE_KAUNAS (Lithuania), STATE_CHERNIHIV, STATE_VOLHYNIA, STATE_TULA, STATE_KHARKIV, STATE_TAURIDA (Aleksandrovsk). STATE_CHERSON (Odessa), STATE_ORYOL
-	
+
 	s:STATE_ZAPORIZHZHIA = {
 		create_state = {
 			country = c:RUS
@@ -9409,6 +9295,7 @@ STATES = {
 		add_homeland = cu:ukrainian
 		add_homeland = cu:russian
 	}
+
 	s:STATE_LUHANSK = {
 		create_state = {
 			country = c:RUS
@@ -9418,11 +9305,9 @@ STATES = {
 		add_homeland = cu:russian
 		add_homeland = cu:ukrainian
 	}
-	
+
 	# ========================================================== India ========================================================== 
-	
-	# Edited: STATE_KASHMIR, STATE_CEYLON
-	
+
 	s:STATE_PAKISTAN_KASHMIR = {
 		create_state = {
 			country = c:LAD
@@ -9434,7 +9319,7 @@ STATES = {
 		}
 		add_homeland = cu:kashmiri
 	}
-	
+
 	s:STATE_MALDIVES = {
 		create_state = {
 			country = c:MLD
@@ -9444,11 +9329,9 @@ STATES = {
 		add_homeland = cu:tamil
 		add_homeland = cu:sinhala
 	}
-	
+
 	# ========================================================== South East Asia ========================================================== 
-	
-	# Edited: STATE_MALAYA, STATE_NORTH_BORNEO, STATE_TENASSERIM, STATE_SUNDA_ISLANDS, STATE_TAHITI
-	
+
 	s:STATE_TANINTHARYI = {
 		create_state = {
 			country = c:BIC
@@ -9458,7 +9341,7 @@ STATES = {
 		add_homeland = cu:burmese
 		add_homeland = cu:karen
 	}
-	
+
 	s:STATE_SINGAPORE = {
 		create_state = {
 			country = c:GBR
@@ -9466,14 +9349,14 @@ STATES = {
 			state_type = unincorporated
 		}
 	}
-	
+
 	s:STATE_BRUNEI = {
 		create_state = {
 			country = c:BRU
 			owned_provinces = { x800170 }
 		}
 	}
-	
+
 	s:STATE_EAST_TIMOR = {
 		create_state = {
 			country = c:POR
@@ -9481,11 +9364,9 @@ STATES = {
 			state_type = unincorporated
 		}
 	}
-	
+
 	# ========================================================== East Asia ========================================================== 
-	
-	# Edited: STATE_PYONGYANG, STATE_SEOUL, STATE_GUANGDONG, STATE_SHAOZHOU, STATE_GUANGXI
-	
+
 	s:STATE_HONG_KONG = {
 		create_state = {
 			country = c:CHI
@@ -9500,6 +9381,7 @@ STATES = {
 		add_homeland = cu:miao
 		add_claim = c:GBR
 	}
+
 	s:STATE_MACAO = {
 		create_state = {
 			country = c:POR
@@ -9514,11 +9396,9 @@ STATES = {
 		add_homeland = cu:miao
 		add_claim = c:CHI
 	}
-	
+
 	# ========================================================== North Africa ========================================================== 
-	
-	# Edited: STATE_ERITREA
-	
+
 	s:STATE_DJIBOUTI = {
 		create_state = {
 			country = c:AWS
@@ -9527,10 +9407,9 @@ STATES = {
 			}
 		}
 	}
-	
+
 	# ========================================================== Subsaharan Africa ========================================================== 
-	# Edited: STATE_ZULULAND, STATE_TRANSVAAL, STATE_KAZEMBE, STATE_GABON, STATE_GUINEA, STATE_SENEGAL, STATE_HEREROLAND, STATE_BOTSWANA, STATE_WADDAI, STATE_NORTH_CAMEROON
-	
+
 	s:STATE_ESWATINI = {
 		create_state = {
 			country = c:SWZ
@@ -9539,6 +9418,7 @@ STATES = {
 			}
 		}
 	}
+
 	s:STATE_LESOTHO = {
 		create_state = {
 			country = c:BST
@@ -9547,6 +9427,7 @@ STATES = {
 		
 		add_homeland = cu:sotho
 	}
+
 	s:STATE_GUINEA_ECUATORIAL = {
 		create_state = {
 			country = c:FNG
@@ -9557,6 +9438,7 @@ STATES = {
 			owned_provinces = { x902089 }
 		}
 	}
+
 	s:STATE_GUINEA_BISSAU = {
 		create_state = {
 			country = c:POR
@@ -9578,6 +9460,7 @@ STATES = {
 		add_homeland = cu:kissi
 		add_claim = c:POR
 	}
+
 	s:STATE_THE_GAMBIA = {
 		create_state = {
 			country = c:SIL
@@ -9594,6 +9477,7 @@ STATES = {
 		add_homeland = cu:wolof
 		add_claim = c:GBR
 	}
+
 	s:STATE_MALAWI = {
 		create_state = {
 			country = c:BMB
@@ -9612,11 +9496,5 @@ STATES = {
 		add_homeland = cu:chewa
 		add_homeland = cu:lacustrine_bantu
 	}
-	s:STATE_BELIZE = {
-		create_state = {
-			country = c:GBR
-			owned_provinces = { xD0B040 x02073E x7D333F }
-			state_type = unincorporated
-		}
-	}
+
 }

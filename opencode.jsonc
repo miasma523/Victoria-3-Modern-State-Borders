@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Workspace boundary: this mod folder, plus one approved external folder.
+  "permissions": [
+    // Baseline: nothing outside this workspace unless explicitly allowed.
+    { "action": "external_directory", "resource": "*", "effect": "deny" },
+
+    // Normal file work inside the workspace.
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "edit", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
+
+    // The rest of the home directory and personal docs stay off-limits.
+    { "action": "external_directory", "resource": "/home/user/*", "effect": "deny" },
+    { "action": "read",               "resource": "/home/user/*", "effect": "deny" },
+    { "action": "edit",               "resource": "/home/user/*", "effect": "deny" },
+
+    // Sole exception: vanilla game files, read-only.
+    { "action": "external_directory", "resource": "/home/user/.steam/steam/steamapps/common/Victoria 3/game/*", "effect": "allow" },
+    { "action": "read",               "resource": "/home/user/.steam/steam/steamapps/common/Victoria 3/game/*", "effect": "allow" },
+    { "action": "edit",               "resource": "/home/user/.steam/steam/steamapps/common/Victoria 3/game/*", "effect": "deny" },
+
+    // Higher-level tools are allowed; shell runs without prompting.
+    { "action": "execute",        "resource": "*", "effect": "allow" },
+    { "action": "subagent",       "resource": "*", "effect": "allow" },
+    { "action": "generate_image", "resource": "*", "effect": "allow" },
+    { "action": "shell",          "resource": "*", "effect": "allow" },
+
+    // Web: search freely; fetch only the Vic3 wiki.
+    { "action": "websearch", "resource": "*", "effect": "allow" },
+    { "action": "webfetch",  "resource": "https://vic3.paradoxwikis.com/*", "effect": "allow" }
+  ]
+}

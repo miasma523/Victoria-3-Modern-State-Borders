@@ -1,0 +1,4154 @@
+@third = @[1/3]
+
+PIR = {
+	pattern = "pattern_solid.tga"
+	color1 = "black"
+	color2 = "white"
+	color3 = "black"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "black"
+	}
+	colored_emblem = {
+		texture = "ce_pirate_skull.dds"
+		color1 = "white"
+	}
+}
+
+SCL = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_scl_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCL_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_scl_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCL_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_scl_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SAC = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sac_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SAC_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sac_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SAC_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sac_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SAC_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sac_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALL = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alsace_lorraine_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALL_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alsace_lorraine_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NIP = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_japanese_empire_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PSU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_psu_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PSU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_psu_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NYC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "nyc_flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALY = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_aly_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALY_subject_RUS = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_aly_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GRM = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_grm_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GRM_absolute_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_grm_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IBE = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ibe_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IBE_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ibe_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IBE_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ibe_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IBE_portugal = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ibe_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IBE_aragon = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ibe_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IBE_navarra = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ibe_6.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AFU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_afu_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AFU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_afu_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AFU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_afu_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALP = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alp_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALP_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alp_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALP_bavarian = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alp_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALP_piedmontian = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alp_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALP_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_alp_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RAG = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rag_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RAG_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rag_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AGI = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_agi_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AGI_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_agi_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FIE = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fie_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FIE_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fie_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LUS = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_lus_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LUS_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_lus_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LUS_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_lus_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LUS_fascist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_lus_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ANG = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ang_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ANG_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ang_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KUK = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kuk_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KUK_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kuk_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KUK_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kuk_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HIS = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_his_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HIS_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_his_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BGD = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_bgd_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEL = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cel_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEL_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cel_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEL_irish = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cel_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEL_scottish = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cel_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEL_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cel_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEL_fascist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cel_6.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GOL = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gol_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GOL_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gol_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GOL_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gol_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GOL_fascist = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gol_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HAC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_hac_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HAC_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_hac_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HAC_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_hac_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IRN = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_irn_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IRN_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_irn_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KUK_original = {
+	pattern = "pattern_vertical_split_01.tga"
+	color1 = "red"
+	color2 = "red"
+	color3 = "white"
+	color4 = "green"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color3
+		color2 = color1
+
+		mask = { 1 }
+	}
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color3
+		color2 = color4
+
+		mask = { 2 }
+	}
+}
+
+SCA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sca_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCA_swedish = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sca_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCA_danish = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sca_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCA_norweigan = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sca_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCA_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sca_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LEV = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_lev_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LEV_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_lev_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+#CAR = {
+#	pattern = "pattern_solid.tga"
+#	color1 = "blue"
+#	color2 = "white"
+#	color3 = "black"
+#
+#	textured_emblem = {
+#		texture = "flag_car_1.dds"
+#		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+#	}
+#}
+
+#CAR_republic = {
+#	pattern = "pattern_solid.tga"
+#	color1 = "blue"
+#	color2 = "white"
+#	color3 = "black"
+#
+#	textured_emblem = {
+#		texture = "flag_car_2.dds"
+#		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+#	}
+#}
+
+#CAR_communist = {
+#	pattern = "pattern_solid.tga"
+#	color1 = "blue"
+#	color2 = "white"
+#	color3 = "black"
+#
+#	textured_emblem = {
+#		texture = "flag_car_3.dds"
+#		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+#	}
+#}
+
+GAU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gau_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GAU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gau_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GAU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gau_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NOU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_nou_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NOU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_nou_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NOU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_nou_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RBU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rbu_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RBU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rbu_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RBU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rbu_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ZAP = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_zap_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ZAP_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_zap_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ZAP_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_zap_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GIT = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_git_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GIT_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_git_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GIT_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_git_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BOE = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_boe_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BOE_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_boe_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TPG = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_tpg_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TPG_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_tpg_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BLK = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_blk_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BLK_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_blk_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BLK_yugoslav = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_blk_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BLK_turkish = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_blk_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BLK_romano_bulgarian = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_blk_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BLK_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_blk_6.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FRK = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_frk_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FRK_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_frk_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FRK_french = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_frk_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FRK_german = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_frk_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FRK_dutch = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_frk_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FRK_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_frk_6.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FSU = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fsu_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FSU_spanish = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fsu_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FSU_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fsu_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FSU_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fsu_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FSU_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_fsu_5.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RMN = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rmn_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RMN_byzantine = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rmn_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RMN_french = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rmn_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RMN_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rmn_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NMA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "Flag-North-Macedonia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NMA_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "Flag-North-Macedonia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NMA_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mac_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMO = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imo_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMO_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imo_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMO_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imo_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FLO = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_flo_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FLO_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_flo_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FLO_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_flo_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GRA = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gra_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GRA_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gra_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GRA_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_gra_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALA = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ala_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALA_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ala_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ALA_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ala_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DNI = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_dni_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DNI_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_dni_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DNI_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_dni_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HCH = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_hch_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HCH_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_hch_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NHO = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_nho_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NHO_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_nho_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CUK = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cuk_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CUK_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cuk_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PRO = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pro_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PRO_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pro_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PAS = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pas_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PAS_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pas_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PAS_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pas_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PGZ = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pgz_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PGZ_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_pgz_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KYV = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kyv_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KYV_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kyv_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KYV_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kyv_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KYV_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_kyv_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOM = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_som_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOM_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_som_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOM_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_som_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TRG = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_trg_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TRG_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_trg_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TRG_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_trg_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RAT = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rat_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RAT_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rat_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RAT_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rat_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RAT_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_rat_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+INO = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ino_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+INO_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ino_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+INO_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ino_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UNA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_una_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UNA_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_una_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UNA_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_una_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOA = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_soa_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOA_brazilian = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_soa_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOA_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_soa_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOA_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_soa_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MLK = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mlk_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MLK_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mlk_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MLK_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mlk_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMF = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imf_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMF_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imf_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMF_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imf_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IMF_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_imf_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MAP = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_map_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MAP_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_map_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MAP_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_map_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EUR = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_eur_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EUR_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+	texture = "flag_eur_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EUR_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_eur_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SNO = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sno_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SNO_japanese = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sno_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SNO_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sno_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SNO_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sno_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AKZ = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_akz_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AKZ_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_akz_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AKZ_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_akz_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+COU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cou_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+COU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cou_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+COU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_cou_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+INT = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_int_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+INT_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_int_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+INT_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_int_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ROC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_roc_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ROC_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_roc_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ROC_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_roc_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TAI = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "Taiwan-Flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TAI_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "Taiwan-Flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TAI_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "Taiwan-Flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BAR = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_bar_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BAR_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_bar_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BAR_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_bar_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ILY = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ily_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ILY_absolute_monarchy = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ily_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ILY_republic = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ily_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ILY_communist = { 
+    pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_ily_4.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+WAU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_wau_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+WAU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_wau_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+WAU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_wau_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EAF = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_eaf_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EAF_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_eaf_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EAF_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_eaf_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CAF = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_caf_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CAF_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_caf_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CAF_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_caf_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SUA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sua_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SUA_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sua_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SUA_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sua_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UGA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_uga_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UGA_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_uga_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UGA_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_uga_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+YUA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_yua_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+YUA_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_yua_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+YUA_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_yua_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOV = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sov_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOV_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sov_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SOV_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_sov_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MGO = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mgo_1.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MGO_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mgo_2.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MGO_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+
+	textured_emblem = {
+		texture = "flag_mgo_3.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MDI = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Maldives.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MDI = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Maldives.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HKG = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Hong-Kong.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HKG_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Hong-Kong.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MAU = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Macao.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MAU_communist = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Macao.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SGA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Singapore.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DJI = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Djibouti.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DKR = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-DPKR.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TRC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Turkmenistan.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LAO_republic = { #todo dynamic
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Laos.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SYR_dictatorship = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Syria.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LBY_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Libya.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ECU_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Ecuador.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CLM_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Colombia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TUN_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Tunisia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MAL_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Mali.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PEU_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Peru.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BOL_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Bolivia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IRQ_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "yellow"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Iraq-Flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NEP_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "yellow"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "nepal-flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BGL_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "bangladesh-flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KAZ_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Kazakhstan.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AFG_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Kazakhstan.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SAW = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Sahrawi-Arab-Democratic-Republic.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MTA = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "mauritania-flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GEO_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Georgia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BOS_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Bosnia-and-Herzegovina.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SYR_republican = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "syria-republic.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+VNZ_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "venezuela-flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SPA_modern = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Spain.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MEX_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Mexico.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TEX_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Texas.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MLY_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Malaysia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CEY_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Sri-Lanka.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AST_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Australia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NZL_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-New-Zealand.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+AFG_emirate = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Islamic-Emirate-Afghanistan.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NEJ_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Saudi-Arabia-Flag.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+OMA_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Oman.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+YEM_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Yemen.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BRU_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Brunei.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CHI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-China.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+POL_flag = { # Poland
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Poland.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SGL_flag = { # Senegal
+	pattern = "pattern_solid.tga"
+	color1 = "red" 
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Senegal.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GUI_flag = { # Guinea 
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Guinea.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MCN_flag = { # Micronesia
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Micronesia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MCN_flag = { # Micronesia
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Micronesia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LTH_flag = { # Lethoso
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Lesotho.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SLO_flag = { # Slovenia
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Slovenia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SLV_flag = { # Slovakia
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Slovakia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ERI_flag = { # Eritrea
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Eritrea.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MCN_flag = { # Micronesia
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Micronesia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BYE_flag = { 
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Belarus.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+JAM_flag = { 
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Jamaica.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+LEB_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Lebanon.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+IDN_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Indonesia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DAI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Vietnam.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SEN_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Senegal.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GNE_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Guinea.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+VNU_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Vanatu.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SLI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Solomon-Islands.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GAM_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-The-Gambia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+PNG_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Papua-New-Guinea.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CRO_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Croatia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+FIJ_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Fiji.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MOL_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Moldova.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GYA_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Guayana.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SRI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Suriname.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GEC_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-GEcuatorial.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UKR_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Ukraine.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BOH_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Czech-Republic.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+UGD_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Uganda.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NAU_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Nauru.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TAT_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Trinidad-Tobago.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CBZ_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Republic-Congo.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+WGR_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-West-Germany.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EGR_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-East-Germany.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KWT_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "black"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Kuwait.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GBI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Guinea-Bissau.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ETM_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-East-Timor.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TON_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Tonga.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BNI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Benin.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MWI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Malawi.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CAD_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Chad.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ANG_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Angola.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NMB_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Namibia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MZM_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Mozambique.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BOT_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Botswana.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ZMB_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Zambia.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ZIM_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Zimbabwe.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MGA_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-South-Sudan.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+KYA_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Kenya.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TAT_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Trinidad-Tobago.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+RWD_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Rwanda.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+BRD_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Burundi.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+EWT_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Eswatini.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+HAI_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Haiti.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+GHA_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Ghana.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TOG_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Togo.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+NRA_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Nigeria.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+CYP_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Cyprus.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+WAD_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Waddai.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+DFR_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Darfur.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+SCF_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Sahel-Confederation.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+TAN_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Tanzania.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+MLT_flag = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag-Malta.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+THA = {
+	# Modern flag of Thailand, adopted 1917
+	
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+	color2 = "blue"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { scale = { 1.0 @[third*2] } position = { 0.50 0.50 } }			
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "blue"
+		color2 = "blue"
+		instance = { scale = { 1.0 @third } position = { 0.50 0.50 } }			
+	}	
+}
+
+BLZ = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag_Belize.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}
+
+ASE = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+	color2 = "white"
+	color3 = "black"
+	
+	textured_emblem = {
+		texture = "Flag_ASEAN.dds"
+		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
+	}
+}

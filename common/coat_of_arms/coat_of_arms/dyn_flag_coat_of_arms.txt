@@ -1,8 +1,0 @@
-FBU_angevin_empire = {
-	pattern = pattern_solid.tga
-	color1 = white
-	textured_emblem = {
-		texture = Angevin_empire_flag.dds
-		instance = { scale = { 1 1 } position = { 0.5 0.5 } }
-	}
-}

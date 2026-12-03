@@ -673,8 +673,6 @@ STATE_CHAD = {
     }
 }
 
-
-
 STATE_DJIBOUTI = {
     id = 1810
     subsistence_building = "building_subsistence_orchard"

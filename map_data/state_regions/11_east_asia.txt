@@ -1475,7 +1475,7 @@ STATE_HONG_KONG = {
         building_gold_mine = 5
         building_lead_mine = 4
         building_logging_camp = 8
-        bg_fishing = 18
+        building_fishing_wharf = 18
     }
     naval_exit_id = 3056
 }
